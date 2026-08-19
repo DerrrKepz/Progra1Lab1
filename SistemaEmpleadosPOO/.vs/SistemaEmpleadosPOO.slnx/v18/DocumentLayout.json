@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Derek\\OneDrive - Universidad Nacional de Costa Rica\\Documentos\\C\u002B\u002B\\SistemaEmpleadosPOO\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FF2068FC-8870-425E-A5A5-F871DCC136FF}|SistemaEmpleadosPOO\\SistemaEmpleadosPOO.vcxproj|C:\\Users\\Derek\\OneDrive - Universidad Nacional de Costa Rica\\Documentos\\C\u002B\u002B\\SistemaEmpleadosPOO\\SistemaEmpleadosPOO\\SistemaEmpleadosPOO.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FF2068FC-8870-425E-A5A5-F871DCC136FF}|SistemaEmpleadosPOO\\SistemaEmpleadosPOO.vcxproj|solutionrelative:SistemaEmpleadosPOO\\SistemaEmpleadosPOO.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SistemaEmpleadosPOO.cpp",
+              "DocumentMoniker": "C:\\Users\\Derek\\OneDrive - Universidad Nacional de Costa Rica\\Documentos\\C\u002B\u002B\\SistemaEmpleadosPOO\\SistemaEmpleadosPOO\\SistemaEmpleadosPOO.cpp",
+              "RelativeDocumentMoniker": "SistemaEmpleadosPOO\\SistemaEmpleadosPOO.cpp",
+              "ToolTip": "C:\\Users\\Derek\\OneDrive - Universidad Nacional de Costa Rica\\Documentos\\C\u002B\u002B\\SistemaEmpleadosPOO\\SistemaEmpleadosPOO\\SistemaEmpleadosPOO.cpp",
+              "RelativeToolTip": "SistemaEmpleadosPOO\\SistemaEmpleadosPOO.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-08-16T17:14:03.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{de1fc918-f32e-4dd7-a915-1792a051f26b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
